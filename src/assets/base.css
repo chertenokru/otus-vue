@@ -1,0 +1,19 @@
+/* Minimal base styles: keep essentials, avoid opinionated defaults */
+
+/* 1) Use border-box sizing universally */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2) Provide a clean slate for layout */
+html, body {
+  height: 100%;
+}
+
+/* 3) Keep only a safe baseline on body; leave typography/colors to components/design system */
+body {
+  margin: 0;           /* instead of resetting margin on all elements */
+  line-height: 1.5;    /* reasonable default; can be overridden */
+}
